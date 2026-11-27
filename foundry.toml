@@ -1,0 +1,24 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+test = "test"
+script = "script"
+solc = "0.8.24"
+optimizer = true
+optimizer_runs = 200
+# OP Stack L2 (GIWA) / BSC 호환 — PUSH0 지원 보장
+evm_version = "shanghai"
+
+[fmt]
+line_length = 110
+tab_width = 4
+
+# RPC 엔드포인트 (env 참조)
+[rpc_endpoints]
+giwa = "${GIWA_RPC_URL}"
+bsc_testnet = "${BSC_TESTNET_RPC_URL}"
+
+# Blockscout 검증 (GIWA)
+[etherscan]
+giwa = { key = "blockscout", url = "https://sepolia-explorer.giwa.io/api", chain = 91342 }
