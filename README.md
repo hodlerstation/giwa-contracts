@@ -1,62 +1,61 @@
 # HodlerStation · GIWA Contracts
 
-**Where actions become rewards.** 크립토 프로젝트의 유저 확보 예산을, 실제로 행동한 사람에게 현금화되는 보상과 지워지지 않는 온체인 이력으로 돌려주는 크립토 커뮤니티 [HodlerStation](https://app.hodlerstation.xyz) 의 GIWA 컨트랙트 공개 저장소입니다.
+**Where actions become rewards.** [HodlerStation](https://app.hodlerstation.xyz) is a crypto community that takes the marketing budgets of crypto projects and pays them out to the users who actually take part, as rewards they can cash out and as onchain records of what they did. This repository holds the contracts HodlerStation runs on GIWA Sepolia.
 
-The smart contracts HodlerStation runs on GIWA Sepolia: a USDT-collateralised reward token, soulbound achievement records, and a bridge that lets partners mark mission goals on-chain.
+- Live service: https://app.hodlerstation.xyz
+- Docs: https://docs.hodlerstation.xyz
+- Partner integration guide: https://docs.hodlerstation.xyz/partners/mission-bridge
+- GASOK Phase 4 submission: [`reports/`](./reports) (English, with Korean copies marked `_KO`)
 
-- 라이브 서비스: https://app.hodlerstation.xyz
-- 문서: https://docs.hodlerstation.xyz
-- 파트너 연동 가이드: https://docs.hodlerstation.xyz/partners/mission-bridge
-- GASOK Phase 4 제출 자료: [`reports/`](./reports)
+## Deployed contracts · GIWA Sepolia (chainId 91342)
 
-## 배포 주소 · GIWA Sepolia (chainId 91342)
+Explorer: https://sepolia-explorer.giwa.io. All six contracts are source-verified on Blockscout.
 
-탐색기: https://sepolia-explorer.giwa.io
-
-| 컨트랙트 | 소스 | 역할 | 주소 |
+| Contract | Source | Role | Address |
 |---|---|---|---|
-| HstToken | [src/HstToken.sol](src/HstToken.sol) | 보상 토큰 HST. 계정별 PURCHASED / EARNED / CREDIT 버킷과 lot 관리 | [0x6865Ac0395E9774C8e5C098E8dBB5b94fb7F841A](https://sepolia-explorer.giwa.io/address/0x6865Ac0395E9774C8e5C098E8dBB5b94fb7F841A) |
-| HstTreasury | [src/HstTreasury.sol](src/HstTreasury.sol) | USDT 담보 예치·발행·상환. `totalMinted <= totalDeposited` 를 컨트랙트가 강제 | [0xD0ea3B54a639951ddFAf6a13563Ee2c258D4e73b](https://sepolia-explorer.giwa.io/address/0xD0ea3B54a639951ddFAf6a13563Ee2c258D4e73b) |
-| HodlerSbt | [src/HodlerSbt.sol](src/HodlerSbt.sol) | 업적 SBT (ERC-721 + ERC-5192, 양도 불가) | [0x6a098224f194a2c9fbe067e92f37adfc14cf246e](https://sepolia-explorer.giwa.io/address/0x6a098224f194a2c9fbe067e92f37adfc14cf246e) |
-| HodlerPoints | [src/HodlerPoints.sol](src/HodlerPoints.sol) | 출석·미션·설문 기여의 서명 기록 | [0xdcb66005377cd56d2b5584f63a4bc4cc7ab36307](https://sepolia-explorer.giwa.io/address/0xdcb66005377cd56d2b5584f63a4bc4cc7ab36307) |
-| HSP (HodlerPointsToken) | [src/HodlerPointsToken.sol](src/HodlerPointsToken.sol) | 양도 불가 포인트 토큰 | [0x9f757507fc0e069ec316368c0c32fcc3c22f88c4](https://sepolia-explorer.giwa.io/address/0x9f757507fc0e069ec316368c0c32fcc3c22f88c4) |
-| HodlerMissionBridge | [src/HodlerMissionBridge.sol](src/HodlerMissionBridge.sol) | 파트너가 목표 달성을 기록하면 미션 자동 승인 | [0x0483bac2fe3ed354c900d46b4467a00b5ba09822](https://sepolia-explorer.giwa.io/address/0x0483bac2fe3ed354c900d46b4467a00b5ba09822) |
+| HstToken | [src/HstToken.sol](src/HstToken.sol) | HST reward token. Tracks PURCHASED / EARNED / CREDIT buckets and lots per account | [0x6865Ac0395E9774C8e5C098E8dBB5b94fb7F841A](https://sepolia-explorer.giwa.io/address/0x6865Ac0395E9774C8e5C098E8dBB5b94fb7F841A) |
+| HstTreasury | [src/HstTreasury.sol](src/HstTreasury.sol) | USDT deposits, minting and redemption. The contract enforces `totalMinted <= totalDeposited` | [0xD0ea3B54a639951ddFAf6a13563Ee2c258D4e73b](https://sepolia-explorer.giwa.io/address/0xD0ea3B54a639951ddFAf6a13563Ee2c258D4e73b) |
+| HodlerSbt | [src/HodlerSbt.sol](src/HodlerSbt.sol) | Achievement SBT (ERC-721 + ERC-5192, non-transferable) | [0x6a098224f194a2c9fbe067e92f37adfc14cf246e](https://sepolia-explorer.giwa.io/address/0x6a098224f194a2c9fbe067e92f37adfc14cf246e) |
+| HodlerPoints | [src/HodlerPoints.sol](src/HodlerPoints.sol) | Signed records of attendance, missions and surveys | [0xdcb66005377cd56d2b5584f63a4bc4cc7ab36307](https://sepolia-explorer.giwa.io/address/0xdcb66005377cd56d2b5584f63a4bc4cc7ab36307) |
+| HSP (HodlerPointsToken) | [src/HodlerPointsToken.sol](src/HodlerPointsToken.sol) | Non-transferable points token | [0x9f757507fc0e069ec316368c0c32fcc3c22f88c4](https://sepolia-explorer.giwa.io/address/0x9f757507fc0e069ec316368c0c32fcc3c22f88c4) |
+| HodlerMissionBridge | [src/HodlerMissionBridge.sol](src/HodlerMissionBridge.sol) | Partners record goal completion and the mission is approved automatically | [0x0483bac2fe3ed354c900d46b4467a00b5ba09822](https://sepolia-explorer.giwa.io/address/0x0483bac2fe3ed354c900d46b4467a00b5ba09822) |
 
-`HodlerPointsLegacy.sol` 은 이전 포인트 기록 컨트랙트이며 폐기 수순입니다. `HstOpGate.sol` 은 운영 서명 권한 게이트입니다.
+`HodlerPointsLegacy.sol` is the previous points record contract and is being retired. `HstOpGate.sol` gates operator signing rights.
 
-## 서비스와의 연결
+## How it connects to the service
 
 ```
-유저 행동 (GIWA tx · 파트너 목표 달성)
-        │  tx 해시 제출 / MissionBridge 기록
+User action (GIWA transaction or partner goal)
+        │  transaction hash / MissionBridge record
         ▼
-HodlerStation 서버: 체인에서 직접 검증 → 미션 자동 승인 (같은 tx 재사용 전역 차단)
+HodlerStation server: reads the chain and approves the mission
+(a transaction can only be used once across all missions)
         │
-        ├─▶ HstTreasury / HstToken : 에스크로된 미션 보상을 HST 로 지급 (담보 불변식 유지)
-        ├─▶ HodlerSbt              : 조건을 채운 업적을 SBT 로 발행
-        └─▶ HodlerPoints / HSP     : 기여 기록과 포인트를 소울바운드로 누적
+        ├─▶ HstTreasury / HstToken : pays the escrowed mission reward in HST (collateral rule holds)
+        ├─▶ HodlerSbt              : issues an SBT when an achievement is reached
+        └─▶ HodlerPoints / HSP     : records contributions and points as soulbound records
 ```
 
-- 미션 보상은 미션을 여는 순간 예산이 에스크로로 묶입니다.
-- 서버는 체인을 진실로 두고 DB 를 인덱서 미러로 씁니다. GIWA 원장은 다른 네트워크와 완전히 분리돼 있습니다.
+- A mission's reward budget is locked in escrow when the mission is created.
+- The server treats the chain as the source of truth and uses its database as an indexed mirror. The GIWA ledger is kept fully separate from other networks.
 
-## 빌드 · 테스트
+## Build and test
 
-[Foundry](https://book.getfoundry.sh) 필요. 외부 의존성 없이 `test/utils/MiniTest.sol` 을 포함합니다.
+Requires [Foundry](https://book.getfoundry.sh). No external dependencies; `test/utils/MiniTest.sol` is included.
 
 ```bash
 forge build
 forge test        # 8 suites, 164 tests
 ```
 
-## 배포
+## Deploy
 
 ```bash
 forge script script/Deploy.s.sol --rpc-url $GIWA_RPC_URL --broadcast --private-key $KEY
 ```
 
-키는 환경변수로만 넘기고 저장소에 넣지 않습니다.
+Pass keys only through environment variables. Never commit them.
 
-## 범위
+## Scope
 
-이 저장소는 온체인 컨트랙트만 담고 있습니다. 서비스(웹·서버) 코드는 비공개이며, 동작은 라이브 서비스에서 직접 확인할 수 있습니다.
+This repository contains the onchain contracts only. The web and server code is private; you can see how it behaves on the live service.
