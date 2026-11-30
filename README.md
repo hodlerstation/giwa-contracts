@@ -1,6 +1,6 @@
 # HodlerStation · GIWA Contracts
 
-**Where actions become rewards.** On [HodlerStation](https://app.hodlerstation.xyz), crypto projects spend their budgets to get real users, creators grow their communities and earn from them, and users get paid for taking part. Rewards are paid in HST, a USDT-backed token, and the record stays on GIWA. This repository holds the contracts HodlerStation runs on GIWA Sepolia.
+**Where actions become rewards.** On [HodlerStation](https://app.hodlerstation.xyz), crypto projects spend their budgets to get real users, creators run fan communities with their own tokens and SBTs, and users get paid for taking part. Rewards are paid in HST, a USDT-backed token, and the record stays on GIWA. This repository holds the contracts HodlerStation runs on GIWA Sepolia.
 
 - Live service: https://app.hodlerstation.xyz
 - Docs: https://docs.hodlerstation.xyz
@@ -9,7 +9,7 @@
 
 ## Why HodlerStation
 
-Compared with quest and points platforms such as Galxe, Zealy, Layer3 and TaskOn. Those connect projects to users. HodlerStation is built for three sides: projects get verified users, creators get budgets, fans and income, and users get paid, so each side's growth feeds the other two.
+Compared with quest and points platforms such as Galxe, Zealy, Layer3 and TaskOn. Those connect projects to users. HodlerStation is built for three sides: projects pay only for missions people complete, creators get a place to reward their fans with their own tokens and SBTs, and users get paid for what they do.
 
 1. **Rewards are backed.** HST can only be minted against deposited USDT, and the HstTreasury contract on GIWA won't mint more than has been deposited. A mission's reward is locked the moment it goes live, so it can't disappear after people take part, and whatever isn't paid out goes back to the mission owner when the mission closes.
 2. **Creators run their own economy.** A creator can issue their own token and their own SBTs, set rules that hand SBTs out automatically (for example to everyone who finishes a mission or holds enough of their token), and pay mission rewards in HST, their token, SBTs or a mix of them.
