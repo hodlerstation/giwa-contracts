@@ -1,6 +1,6 @@
 # HodlerStation · GIWA Contracts
 
-**Where actions become rewards.** [HodlerStation](https://app.hodlerstation.xyz) is a crypto community that takes the marketing budgets of crypto projects and pays them out to the users who actually take part, as rewards they can cash out and as onchain records of what they did. This repository holds the contracts HodlerStation runs on GIWA Sepolia.
+**Where actions become rewards.** [HodlerStation](https://app.hodlerstation.xyz) is a crypto community where you get paid for what you do. Projects and creators post missions and fund the rewards in HST, a token backed by USDT. Holders do the missions, get paid, and each completion is recorded on GIWA. This repository holds the contracts HodlerStation runs on GIWA Sepolia.
 
 - Live service: https://app.hodlerstation.xyz
 - Docs: https://docs.hodlerstation.xyz
