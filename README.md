@@ -1,6 +1,6 @@
 # HodlerStation · GIWA Contracts
 
-**Where actions become rewards.** [HodlerStation](https://app.hodlerstation.xyz) is a crypto community where you get paid for what you do. Projects and creators post missions and fund the rewards in HST, a token backed by USDT. Holders do the missions, get paid, and each completion is recorded on GIWA. This repository holds the contracts HodlerStation runs on GIWA Sepolia.
+**Where actions become rewards.** [HodlerStation](https://app.hodlerstation.xyz) brings crypto projects, creators and users together so they grow each other. Projects bring budgets, creators bring communities, users bring real activity, and everyone gets paid in USDT-backed HST, with the record kept on GIWA. This repository holds the contracts HodlerStation runs on GIWA Sepolia.
 
 - Live service: https://app.hodlerstation.xyz
 - Docs: https://docs.hodlerstation.xyz
@@ -9,13 +9,14 @@
 
 ## Why HodlerStation
 
-Compared with quest and points platforms such as Galxe, Zealy, Layer3 and TaskOn.
+Compared with quest and points platforms such as Galxe, Zealy, Layer3 and TaskOn. Those connect projects to users. HodlerStation is built for three sides: projects get verified users, creators get budgets, fans and income, and users get paid, so each side's growth feeds the other two.
 
 1. **Rewards are backed.** HST can only be minted against deposited USDT, and the HstTreasury contract on GIWA won't mint more than has been deposited. A mission's reward is locked the moment it goes live, so it can't disappear after people take part, and whatever isn't paid out goes back to the mission owner when the mission closes.
 2. **Creators run their own economy.** A creator can issue their own token and their own SBTs, set rules that hand SBTs out automatically (for example to everyone who finishes a mission or holds enough of their token), and pay mission rewards in HST, their token, SBTs or a mix of them.
 3. **Creators can team up.** Several creators can pool HST and their own tokens into one joint mission. If it is refunded, each co-host gets back their share.
-4. **SBTs come with perks.** Mission completions, attendance and survey answers are recorded on GIWA as non-transferable SBTs (ERC-5192) and HSP points, and each SBT can carry its own benefit. OG SBT holders, for example, pay 50% less in platform fees.
-5. **Onchain proof and zero-API partners.** For actions on GIWA, a user submits the transaction hash and we check the chain directly and approve it on the spot; a transaction can't be used twice. Partners only record goal completion on the MissionBridge contract. The game Siegekin opened a four-step mission series this way, and 21 completions were approved with no manual review.
+4. **More than missions.** Surveys, tasks, attendance check-ins, raffles and avatars with wearables give people a reason to come back between missions.
+5. **SBTs come with perks.** Mission completions, attendance and survey answers are recorded on GIWA as non-transferable SBTs (ERC-5192) and HSP points, and each SBT can carry its own benefit. OG SBT holders, for example, pay 50% less in platform fees.
+6. **Onchain proof and zero-API partners.** For actions on GIWA, a user submits the transaction hash and we check the chain directly and approve it on the spot; a transaction can't be used twice. Partners only record goal completion on the MissionBridge contract. The game Siegekin opened a four-step mission series this way, and 21 completions were approved with no manual review.
 
 Under the hood, our settlement engine saves every signed transaction before sending it, fills nonce gaps on its own and never sends the same onchain write twice. In September we let a wave of automated sign-ups run as a live stress test instead of blocking it; the engine handled it, and we have sent 4,855,666 transactions to GIWA so far (as of November 29, 2026).
 
