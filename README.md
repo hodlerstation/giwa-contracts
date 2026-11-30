@@ -5,7 +5,7 @@
 - Live service: https://app.hodlerstation.xyz
 - Docs: https://docs.hodlerstation.xyz
 - Partner integration guide: https://docs.hodlerstation.xyz/partners/mission-bridge
-- GASOK Phase 4 submission: [`reports/`](./reports) (English, with Korean copies marked `_KO`)
+- GASOK Phase 4 submission: [`reports/`](./reports) (English)
 
 ## Why HodlerStation
 
