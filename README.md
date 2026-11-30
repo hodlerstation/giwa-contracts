@@ -9,7 +9,7 @@
 
 ## Why HodlerStation
 
-Compared with quest and points platforms such as Galxe, Zealy, Layer3 and TaskOn. Those connect projects to users. HodlerStation is built for three sides: projects pay only for missions people complete, creators get a place to reward their fans with their own tokens and SBTs, and users get paid for what they do.
+Compared with quest and points platforms such as Galxe, Zealy, Layer3 and TaskOn. On those, projects ask and users answer. On HodlerStation anyone can open a mission, not just projects: projects get real participants and pay only for completed missions, creators reward their fans with their own tokens and SBTs and co-host missions, and users get paid and can open missions of their own.
 
 1. **Rewards are backed.** HST can only be minted against deposited USDT, and the HstTreasury contract on GIWA won't mint more than has been deposited. A mission's reward is locked the moment it goes live, so it can't disappear after people take part, and whatever isn't paid out goes back to the mission owner when the mission closes.
 2. **Creators run their own economy.** A creator can issue their own token and their own SBTs, set rules that hand SBTs out automatically (for example to everyone who finishes a mission or holds enough of their token), and pay mission rewards in HST, their token, SBTs or a mix of them.
